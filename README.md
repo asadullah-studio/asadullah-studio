@@ -1,4 +1,4 @@
-![MasterHead](https://camo.githubusercontent.com/b0d12c640e969f1cff1c70bb51c8e1eedfee5f546b1b061c9d1a9a91e70d15c3/68747470733a2f2f6d617275663030312d6d742e6769746875622e696f2f5072656d69756d2d44656c69766572792f7765622e676966)
+![MasterHead](/banner.gif)
 <h1 align="center">Hi 👋, I'm Asadullah Al Galib</h1>
 <h3 align="center">JavaScript Enthusiast | MERN Stack Developer | Crafting Modern Web Experiences</h3>
 
